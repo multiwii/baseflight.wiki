@@ -30,6 +30,14 @@ it will be deleted immediately.
 
              if (foo) bar(); 
 will not be tolerated. sticking all code on one line doesn't make it faster.
+* if/else blocks which only contain a single line body don't need to use opening/closing braces:
+
+             if (foo)
+                 bar();
+             else {
+                 baz();
+                 beep();
+             }
 * inline commenting should use C++ "//" comment notation. Space must be inserted between "//" and comment text:
 
              // this is a valid comment
@@ -75,7 +83,7 @@ Filenames should not be longer than 10 characters (not counting drv_ prefix, if 
 
 
 # Code quality
-Crap code will not be tolerated. it has to work good AND look good. hacks, direct copypaste from other projects, large blocks of uncommented code.
+Crap code will not be tolerated. it has to work good AND look good. hacks, direct copypaste from other projects, large blocks of uncommented code are not allowed.
 
 ##Compiler options
 Code which depends on a particular compiler/OS, will not be accepted.
