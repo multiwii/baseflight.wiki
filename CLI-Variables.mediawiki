@@ -46,6 +46,7 @@ NOTE: These settings always describe LATEST firmware source release, and do not 
 1 - Spektrum 11bit (2048)<br />
 2 - Futaba SBUS<br />
 3 - Graupner SUMD<br />
+4 - Multiwii Serial Protocol <br />
 Note, that SBUS will require a signal inverter in order to connect. 
 |-
 | '''telemetry_port''' || Choose which serial interface will be used for telemetry output. 0 = UART, 1 = SoftSerial port #1, 2 = SoftSerial port #2
