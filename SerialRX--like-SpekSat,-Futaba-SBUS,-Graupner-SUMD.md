@@ -17,4 +17,5 @@ and then choose the type of receiver by typing one of the following lines<br>
 "set serialrx_type=0" for Spektrum 10bit (1024)<br>
 "set serialrx_type=1" for Spektrum 11bit (2048)<br>
 "set serialrx_type=2" for Futaba SBUS mode<br>
-"set serialrx_type=3" for  for Graupner SUMD<br>
+"set serialrx_type=3" for Graupner SUMD<br>
+"set serialrx_type=4" for msp<br>
