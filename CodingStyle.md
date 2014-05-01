@@ -1,4 +1,4 @@
-# Guidlines
+# Guidelines
 
  1. **working code**
  2. **proper formatting**
