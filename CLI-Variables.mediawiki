@@ -9,6 +9,8 @@ NOTE: These settings always describe LATEST firmware source release, and do not 
 == Global settings ==
 
 {| 
+| '''emf_avoidance''' || setting this increases the processor speed from the default 72MHz, to move the 6th harmonic away from 432MHz.
+|-
 | '''looptime''' || This is the main loop time (in us). Changing this affects PID effect. Default of 3500us/285Hz should work  for everyone. Setting it to zero does not limit loop time, so it will go as fast as possible (about 750us/1.3kHz) in latest builds. 
 |-
 | '''midrc'''  || This is an important number to set in order to avoid trimming receiver/transmitter. Most standard receivers will have this at 1500, however Futaba transmitters will need this set to 1520. A way to find out if this needs to be changed, is to clear all trim/subtrim on transmitter, and connect to GUI. Note the value most channels idle at - this should be the number to choose. Once midrc is set, use subtrim on transmitter to make sure all channels (except throttle of course) are centered at midrc value. 
