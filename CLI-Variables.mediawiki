@@ -9,7 +9,7 @@ NOTE: These settings always describe LATEST firmware source release, and do not 
 == Global settings ==
 
 {| 
-| '''emf_avoidance''' || setting this increases the processor speed from the default 72MHz, to move the 6th harmonic away from 432MHz.
+| '''emf_avoidance''' || Default value is 0 for 72MHz processor speed.  Setting this to 1 increases the processor speed, to move the 6th harmonic away from 432MHz.
 |-
 | '''looptime''' || This is the main loop time (in us). Changing this affects PID effect. Default of 3500us/285Hz should work  for everyone. Setting it to zero does not limit loop time, so it will go as fast as possible (about 750us/1.3kHz) in latest builds. 
 |-
