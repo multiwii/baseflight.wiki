@@ -7,4 +7,4 @@
 - [ ] fix vector getting too short in mag-less headfree (need to normalize)
 - [ ] does GPS actually work? fix it
 - [ ] Naze32pro (F3) support
-- [ ] RSSI input on rc pin 2 (or whereever) when feature ppm enabled
+- [ ] pwm RSSI input (eg from FrSky D4R in ppm mode) on rc pin 2 (or whereever) when feature ppm enabled
