@@ -38,6 +38,17 @@ will not be tolerated. sticking all code on one line doesn't make it faster.
                  baz();
                  beep();
              }
+* The above also applies to for/while loops:
+
+
+             for (i = 0; i < 10; i++)
+                 printf("lol\n");
+             while (i--)
+                 blink();
+             while (1) {
+                 loop();
+                 calculate();
+             }
 * inline commenting should use C++ "//" comment notation. Space must be inserted between "//" and comment text:
 
              // this is a valid comment
@@ -65,7 +76,7 @@ Likewise, there is space between addressof operator but not after it:
 
 ## Variables
 
-Generally, **lowerCamelCase is preferred** for function names, arguments, etc.For configuration variables that are user accessible via CLI or similar, all_lowercase with underscore is permitted: int gps_index;
+Generally, **lowerCamelCase is preferred** for function names, arguments, etc. For configuration variables that are user accessible via CLI or similar, all_lowercase with underscore is permitted: int gps_index;
 
 structs are named with lowerCamelCase_t, adding the "_t" suffix. Named enums are generally UpperCamelCase without suffix.
 
@@ -78,8 +89,8 @@ Device drivers must have drv_ prefix and avoid importing global variables from t
 File names should be short and to the point. ideally, filename would be a single word or two words separated by underscore, all in lower_case. Examples: 
 
      data.c 
-     much_gps.c.
-Filenames should not be longer than 10 characters (not counting drv_ prefix, if applicable).
+     much_gps.c
+Filenames must not be longer than 10 characters (not counting drv_ prefix, if applicable).
 
 
 # Code quality
