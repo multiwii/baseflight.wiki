@@ -30,7 +30,7 @@ it will be deleted immediately.
 
              if (foo) bar(); 
 will not be tolerated. sticking all code on one line doesn't make it faster.
-* if/else blocks which only contain a single line body don't need to use opening/closing braces:
+* if/else blocks which only contain a single line body must not use opening/closing braces:
 
              if (foo)
                  bar();
