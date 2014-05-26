@@ -1,9 +1,9 @@
 # F1 platform
 
-- [ ] LSM303D
-- [ ] SBUS Inverter (research)
-- [ ] Mag disable pad
-- [ ] Spek-Sat port (eg naze32pro)
+- [X] SBUS Inverter (done)
+- [X] Spek-Sat port (done)
+- [ ] LSM303D (might not happen, research)
+- [ ] Mag disable pad (research)
 
 # F3 platform
 
