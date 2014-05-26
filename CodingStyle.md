@@ -82,6 +82,18 @@ structs are named with lowerCamelCase_t, adding the "_t" suffix. Named enums are
 
 Avoid global variables. Use structs to communicate between modules or threads.
 
+While baseflight is built as C99, declaring variables in the middle of scope just because of laziness is not allowed. Do not do this:
+
+    void foo(void)
+    {
+        int bar;
+        somecode();
+        morecode();
+        ...;
+        int baz;
+        code(&baz);
+    }
+
 ## File naming
 
 Device drivers must have drv_ prefix and avoid importing global variables from the rest of the project. pass all required data to a driver via driver-specific init struct.
