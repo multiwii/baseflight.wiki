@@ -7,6 +7,9 @@
 
 # F3 platform
 
+- [ ] usb virtual port
+- [ ] usb composite devices, write/read eeprom as fs
+- [ ] spi sensors
 - [ ] ???
 
 # F4 platform
