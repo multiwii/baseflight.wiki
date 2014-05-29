@@ -15,5 +15,5 @@ The project include a uVision project file and a Makefile. Here is more informat
 
 ## Contributing to Baseflight 
  * [Coding style](https://github.com/multiwii/baseflight/wiki/CodingStyle)
- * [Todo](https://github.com/multiwii/baseflight/wiki/Development-Todo)
- * [Hardware TODO](https://github.com/multiwii/baseflight/wiki/Hardware-ToDo)
+ * [Development Todo](https://github.com/multiwii/baseflight/wiki/Development-Todo)
+ * [Hardware Todo](https://github.com/multiwii/baseflight/wiki/Hardware-ToDo)
