@@ -51,7 +51,7 @@ NOTE: These settings always describe LATEST firmware source release, and do not 
 4 - Multiwii Serial Protocol <br />
 Note, that SBUS will require a signal inverter in order to connect. 
 |-
-| '''telemetry_port''' || Choose which serial interface will be used for telemetry output. 0 = UART, 1 = SoftSerial port #1, 2 = SoftSerial port #2
+| '''telemetry_port''' || Choose which serial interface will be used for telemetry output. 0 = UART, 1 = SoftSerial port #1 (rc pins 5-rx/6-tx), 2 = SoftSerial port #2 (rc pins 7-rx/8-tx)
 |-
 | '''telemetry_provider''' || Choose what type of telemetry to output. Currently available: 0 = FrSky D8-compatible telemetry, 1 = Graupner HoTT telemetry
 |-
