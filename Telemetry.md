@@ -1,4 +1,15 @@
-## HoTT telemetry
+Softserial leverages spare rc pins. This setup requires 'feature ppm' with ppm capable receiver hooked up to rc pin 1
+
+| Serial Interface | Rx | Tx |
+|-----------------:|:-----:|:-----:|
+| UART2 | RC3 | RC4 |
+| Softserial #1 | RC5 | RC6 | 
+| Softserial #2 | RC7 | RC8 |
+
+
+***
+
+## HoTT telemetry over softserial
 
 Enable HoTT telemetry on softserial port 1 with the following commands:
 
@@ -26,7 +37,7 @@ As noticed by Skrebber the GR-12 (and probably GR-16/24, too) are based on a PIC
 
 Note: The softserial ports are not listed as 5V tolerant in the STM32F103xx data sheet pinouts and pin description section.  Verify if you require a 5v/3.3v level shifters.  The softserial port should not be inverted.
 
-## FrSky on softserial
+## FrSky telemetry over softserial
 
 ```
 feature PPM
