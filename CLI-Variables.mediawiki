@@ -70,7 +70,7 @@ Note, that SBUS will require a signal inverter in order to connect.
 | '''power_adc_channel''' || This selects the ADC input channel for an external current sensor.
 0: disabled, 1: input via CH2, 9: input via CH8
 |-
-| '''currentscale''' || This sets the output voltage to current scaling for the current sensor in 0.1 mV/A steps. 
+| '''currentscale''' || This sets the output voltage to current scaling for the current sensor in 0.1 mV/A steps. 400 is 40mV/A such as the ACS756 sensor outputs. 183 is the setting for the Überdistro with a 0.25mOhm shunt.
 |-
 | '''currentoffset''' || This sets the output offset voltage of the current sensor in millivolts.
 |-
