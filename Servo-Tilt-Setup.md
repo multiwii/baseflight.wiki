@@ -8,7 +8,7 @@ Software:
 
 1. Enter the CLI tab in Basefligh Configurator.
 
-2. Enter "**mixer quadp**" to set the mixer to Quad Plus
+2. Enter "**mixer quadp**" or "**mixer quadx**" to set the mixer to Quad Plus or Quad X configuration. Note: Plus means you have one motor in front, one in the back, and one on the left and the right. X means you have 2 motors on the left and 2 on the right. For H quads, and most common quads, you want the quadx mixer.
 
 3. Enter "**feature SERVO_TILT**" to turn camera stabilization on.
 
