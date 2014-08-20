@@ -6,6 +6,7 @@ This page is a work in progress. You can [add a new page](https://github.com/mul
 * [CLI Variables Reference](https://github.com/multiwii/baseflight/wiki/CLI-Variables)
 * [SBUS/Spektrum/Graupner](https://github.com/multiwii/baseflight/wiki/SerialRX--like-SpekSat,-Futaba-SBUS,-Graupner-SUMD)
 * [Telemetry](https://github.com/multiwii/baseflight/wiki/Telemetry)
+* [Camera Stabilization / Servo Tilt](https://github.com/multiwii/baseflight/wiki/Servo-Tilt-Setup)
 
 ## Building Baseflight from source
 The project include a uVision project file and a Makefile. Here is more information:
