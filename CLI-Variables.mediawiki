@@ -29,6 +29,8 @@ NOTE: These settings always describe LATEST firmware source release, and do not 
 |-
 | '''retarded_arm''' || Disabled by default, enabling (setting to 1) allows disarming by throttle low + roll. This could be useful for non-acro tricopters, where default arming by yaw could move tail servo too much. 
 |-
+| '''disarm_kill_switch''' || Enabled by default. Disarms the motors independently of throttle value. By setting it to 0 baseflight reverts to the old behaviour of disarming only when the throttle is low. Only applies when arming and disarming with an AUX channel.
+|-
 | '''small_angle''' || If the copter tilt angle exceed this value the copter will refuse to arm. default is 25°.
 |-
 | '''serial_baudrate''' || This is the baud rate used for main serial interface - default of 115200 is probably best to leave alone. Can be changed if for example RF telemetry such as XBee is used which is limited to 57600 baud. 
