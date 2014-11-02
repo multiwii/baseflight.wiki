@@ -1,9 +1,10 @@
-
-# basic failsafe
+# triggering failsafe from signal lost
 
 **failsafe_delay** = 10
+
 **failsafe_off_delay** = 200
-**failsafe_throttle **= 1200
+
+**failsafe_throttle** = 1200
 
 
 # triggering failsafe from live rx
