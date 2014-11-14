@@ -18,6 +18,27 @@ See here where the 3.3V pin is [Rev5 pdf](http://www.abusemark.com/downloads/naz
 
 Or you use a 3.3V adapter cable [3.3V adapter cable](http://www.hobbyking.com/hobbyking/store/__24524__ZYX_S_DSM2_DSMJ_Satellite_Receiver_Cable.html)
 
+# How to bind spektrum satellite to Tx without main Rx
+- Make sure that satellite has been connected correctly.
+- Connect Naze32 to USB
+- Open baseflight and connect to Naze32 (baseflight app in Chrome)
+- From Configuration tab make sure that you have selected "Enable
+Serial-based receiver" and Serial receiver is correct (e.g. SPEKTRM2048
+for DSMX)
+- From CLI tab type: "set spektrum_sat_bind = 9" for DSMX or "set
+spektrum_sat_bind = 5" from DSM2
+- type "save" and after Naze32 reboot remove USB cable (=Power off the
+Naze32)
+- Wait a sec and reconnect the USB cable. After cold start satellite led
+should start blinking and transmitter should be turned on while pressing
+the bind button.
+- After binding satellite led should be solid. Connect baseflight and
+use receiver tab to test that satellite is working correctly.
+- Final step is to go to CLI tab and type "set spektrum_sat_bind = 0"
+and then type "save". This must be done so that satellite doesn't go
+back to
+binding mode when Naze32 is repowered again.
+
 # SBUS
 For SBUS you need a hardware signal inverter. Signal goes to input pin 4, power is 5V.
 [Cheap SBUS inverter](http://www.hobbyking.com/hobbyking/store/__24523__ZYX_S_S_BUS_Connection_Cable.html)
