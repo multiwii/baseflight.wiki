@@ -1,4 +1,15 @@
 # Hardware
+For Jtag/SWD connection you will need to solder on a 10 pin 0.05” debug connector connected to ‘SWD’ port of STM32. As shown in the picture.
+
+![Jtag Connector](http://lh6.googleusercontent.com/-deCZaqZjF2Y/VGgxqr_8EeI/AAAAAAAAA5Y/dNtJFy0WqsE/w547-h536-no/DSC_0450.JPG)
+
+
+For more information the Jtag from Arm [Debug Connection Info](http://infocenter.arm.com/help/topic/com.arm.doc.faqs/attached/13634/cortex_debug_connectors.pdf)
+
+The pin layout, pin One is marked with an arrow on the Naze32 Board.
+
+![Pin Layout](https://www.olimex.com/Products/ARM/JTAG/ARM-JTAG-20-10/resources/ARM-JTAG-20-10.png )
+
 
 Various debugging hardware solutions exist, the Segger J-Link clones are cheap and are known to work on Windows with both the Naze and Olimexino platforms.
 
@@ -166,4 +177,3 @@ Then finally you can use Eclipse debug features to inspect variables, memory, st
 If Eclipse can't find your breakpoints and they are ignored then check your path mappings (if using cygwin) or use the other debugging launcher as follows.  Note the 'Select other...' at the bottom of the configuration window.
 
 ![](https://raw.github.com/wiki/multiwii/baseflight/images/eclipse-gdb-debugging/config 8 - If breakpoints do not work.PNG)
-
