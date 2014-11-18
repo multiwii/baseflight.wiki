@@ -25,6 +25,14 @@ If your code looks like
              for(i=0;i<10;i++)crap(i);
 it will be deleted immediately.
 
+* New line will be inserted between variable declarations at top of scope and code following it:
+
+        void func(void)
+        {
+                int foo;
+                
+                for (foo = 0; ...
+        }
 * Curly brace on same line for everything except function definitions
 * if/else/while/etc blocks all break to new line after condition. stuff like 
 
