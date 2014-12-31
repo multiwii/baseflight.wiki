@@ -13,4 +13,4 @@
 
 if transmitter throttle does go under failsafe_detect_threshold value it will trigger the failsafe.
 
-If you dont plane to use this feature mod your transmitter endpoints so that throttle does not go under 1000
+If you don't plan to use this feature mod your transmitter endpoints so that throttle does not go under 1000
