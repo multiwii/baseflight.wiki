@@ -56,3 +56,5 @@ Multwii serial protocol rc commande. It will listen on the main serial port
 
 # IBUS
 IBUS is simple, ground, input pin 4, 5V power. Use the ibus "out" or ibus "servo" connector.
+
+![](http://i.imgur.com/zuQze7A.jpg)
