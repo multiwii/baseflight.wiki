@@ -15,6 +15,7 @@ Baseflight project would like to maintain code quality and readability, and thus
 baseflight uses [K&R indent style](http://en.wikipedia.org/wiki/Indent_style#K.26R_style) with **4 space indent, NO hard tabs** (all tabs are replaced by spaces). As an example, output of "indent -kr -nut -l400" would format the code acceptable for this project. Eclipse can be used to re-format the code in the event of "indent" not being available.
 
 You can also run your code through "astyle" with the following options: 
+
     astyle --style=kr --indent=spaces=4 --pad-header --pad-oper --align-pointer=name --align-reference=none --convert-tabs --indent-switches  --min-conditional-indent=1 --preserve-date --suffix=none --mode=c src/*.*
 
  * Spaces between operators/parameters, but not between ()'s: 
