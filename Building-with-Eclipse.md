@@ -12,34 +12,33 @@ Make sure you have a valid ARM toolchain in the path
 ![](http://i.imgur.com/dAbscJo.png)
 
 # Long version
-* First you need an ARM toolchain. Good choices are **GCC ARM Embedded** (https://launchpad.net/gcc-arm-embedded) or **Yagarto** (http://www.yagarto.de).
-* Now download Eclipse and unpack it somewhere. At the time of writing Eclipse 4.2 was the latest stable version.
+* First you need an ARM toolchain. **GCC ARM Embedded** is the preferred choice (https://launchpad.net/gcc-arm-embedded).
+* Now download Eclipse and unpack it somewhere. At the time of writing Eclipse 4.4.2 (Luna) was the latest stable version.
 * To work with ARM projects in Eclipse you need a few plugins:
 	+ **Eclipse C Development Tools** (CDT) (available via *Help > Install new Software*).
 	+ **Zylin Embedded CDT Plugin** (http://opensource.zylin.com/embeddedcdt.html).
 	+ **GNU ARM Eclipse** (http://sourceforge.net/projects/gnuarmeclipse/).
 	+ If you want to hook up an SWD debugger you also need the **GDB Hardware Debugging** plugin (Also available via *Install new Software*).
-* Now clone the project to your harddrive.
+* Now clone the project to your hard drive.
 * Create a new C project in Eclipse and choose ARM Cross Target Application and your ARM toolchain.
 * Import the Git project into the C project in Eclipse via *File > Import > General > File System*.
 * Activate Git via *Project > Team > Share Project*.
-* Switch to the master branch in Eclipse (*Project > Team > Switch To > master*).
 * The next thing you need to do is adjust the project configuration. There is a Makefile included that works but you might want to use GNU ARM Eclipse's automatic Makefile generation. Open the Project configuration and go to *C/C++ Build > Settings*
 	* Under *Target Processor* choose "cortex-m3"
-	* Under *ARM Yagarto [Windows/Mac OS] Linker > General* (or whatever toolchain you chose)
+	* Under *Cross ARM C Linker > General* (or whatever toolchain you chose)
 		+ Browse to the Script file *stm32_flash.ld*
 		+ Uncheck "Do not use standard start files"
 		+ Check "Remove unused sections"	
-	* Under *ARM Yagarto [Windows/Mac OS] Linker > Libraries*
+	* Under *Cross ARM C Linker > Libraries*
 		+ Add "m" for the math library
-	* Under *ARM Yagarto [Windows/Mac OS] Compiler > Preprocessor* add the following 2 items to "Defined Symbols":
+	* Under *Cross ARM C Compiler > Preprocessor* add the following 2 items to "Defined Symbols":
 		+ STM32F10X_MD
 		+ USE_STDPERIPH_DRIVER
-	* Under *ARM Yagarto [Windows/Mac OS] Compiler > Directories* add the following 3 items
+	* Under *Cross ARM C Compiler > Directories* add the following 3 items
 		+ ${workspace_loc:/${ProjName}/lib/CMSIS/CM3/CoreSupport}
 		+ ${workspace_loc:/${ProjName}/lib/CMSIS/CM3/DeviceSupport/ST/STM32F10x}
 		+ ${workspace_loc:/${ProjName}/lib/STM32F10x_StdPeriph_Driver/inc}
-	* Under *ARM Yagarto [Windows/Mac OS] Compiler > Miscellaneous* add the following item to "Other flags":
+	* Under *Cross ARM C Compiler > Miscellaneous* add the following item to "Other flags":
 		+ -fomit-frame-pointer
 * The code in the support directory is for uploading firmware to the board and is meant for your host machine. Hence, it must not be included in the build process. Just right-click on it to open its properties and choose "Exclude from build" under *C/C++ Build > Settings*
 * The last thing you need to do is adding your toolchain to the PATH environment variable.
