@@ -6,7 +6,7 @@
 
 Code not following these guidelines will not be accepted into the project no matter how great or useful it might appear to be. Sloppy and inconsistent formatting and indentation will not be tolerated.
 
-#Coding style
+# Coding style
 
 Baseflight project would like to maintain code quality and readability, and thus have set strict rules on code formatting, indentation, variable naming, etc.
 
